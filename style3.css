@@ -1,0 +1,21 @@
+body {
+    display: flex;
+    width:20%; 
+    height: 100vh;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+#deuxième {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+
+
+
+
+
+     
+
